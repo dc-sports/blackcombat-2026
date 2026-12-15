@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>블랙컴뱃 2026 결산 · 2027 일정</title>
+<style>
+/* 갤러리 게시글 iframe 전용: 프레임 높이 안에서만 스크롤, 외부 링크·고정 헤더·모달 없음 */
+:root{--top1:#0b0b0d;--top2:#1c1c21;--red:#c8102e;--red-bg:#fbe9ec;--red-ink:#9d0c24;--ink:#1d1f26;--sub:#666a78;--line:#e4e5ea;--bg:#f5f5f7;--card:#fff;--soft:#f8f8fa;--live:#16794a;
+--au:#c9971a;--aubg:#fbf3df;--num:#2b2b33;--numbg:#ececf0;--cup:#2f6fd6;--cupbg:#e8f0fd;
+--f:"Pretendard","Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:var(--f);background:var(--card);color:var(--ink);font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow:hidden}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+button:focus-visible{outline:2px solid var(--red);outline-offset:1px;border-radius:6px}
+.app{height:100%;min-height:460px;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+
+/* 상단 */
+.top{background:linear-gradient(115deg,var(--top1),var(--top2) 70%,#2a2a31);color:#fff;padding:12px 16px 0;flex:none}
+.t1{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.t1 h1{font-size:19px;letter-spacing:-.4px;font-weight:900;display:flex;align-items:center;gap:8px}
+.t1 h1 em{font-style:normal;color:#ff4b5c}
+.t1 h1 .logo{width:32px;height:32px;flex:none;margin:-4px 0 -4px -2px}
+.rng{font-size:12.5px;font-weight:700;color:#d6d6de;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);padding:2px 9px;border-radius:999px}
+.t1 .sp{flex:1}
+.stat{display:flex;gap:12px;font-size:12px;color:#c4c4cc;font-weight:700}
+.stat b{color:#fff;font-size:14px;font-variant-numeric:tabular-nums}
+.next{margin-top:9px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border-radius:9px;padding:7px 10px;font-size:13px;min-width:0}
+.next .k{flex:none;font-size:11px;font-weight:900;letter-spacing:.5px;color:#fff;background:var(--red);padding:1px 7px;border-radius:5px}
+.next .m{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.next .cd{margin-left:auto;flex:none;font-weight:900;color:#ff6b7a;font-variant-numeric:tabular-nums}
+.tabs{display:flex;gap:2px;margin-top:10px}
+.tab{flex:1;padding:9px 4px 10px;font-weight:800;font-size:14px;color:#b9b9c2;border-radius:9px 9px 0 0;white-space:nowrap}
+.tab small{font-size:11.5px;font-weight:700;opacity:.75;margin-left:3px}
+.tab[aria-selected="true"]{background:var(--bg);color:var(--ink)}
+
+/* 본문 */
+.panel{flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch}
+.pin{padding:12px 14px 18px}
+.lead{font-size:13px;color:var(--sub);margin:0 2px 10px;word-break:keep-all}
+.lead b{color:var(--ink)}
+.more{margin:16px 2px 8px;font-size:13px;font-weight:900;color:var(--ink);display:flex;align-items:center;gap:8px}
+.more:after{content:"";flex:1;height:1px;background:var(--line)}
+.more:first-child{margin-top:4px}
+.src{font-size:11.5px;color:var(--sub);font-weight:700;word-break:keep-all}
+
+/* 요약 숫자 */
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 10px}
+.kpi b{display:block;font-size:19px;font-weight:900;letter-spacing:-.4px;font-variant-numeric:tabular-nums}
+.kpi span{font-size:11.5px;color:var(--sub);font-weight:700;word-break:keep-all}
+
+/* 탭1: 결과 */
+.bout{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.bout+.bout{margin-top:10px}
+.bout.main{border-top:3px solid var(--red)}
+.bout.ti{border-top:3px solid var(--au)}
+.bout.main.ti{border-top-color:var(--red)}
+.bh{display:flex;align-items:center;gap:8px;padding:9px 13px;border-bottom:1px solid var(--line);background:var(--soft);flex-wrap:wrap}
+.bh .pos{font-size:11px;font-weight:900;padding:1px 8px;border-radius:5px;background:#eceef3;color:var(--sub)}
+.bout.main .bh .pos{background:var(--red);color:#fff}
+.bh .dv{font-size:12.5px;font-weight:800;color:var(--sub);word-break:keep-all}
+.bh .bt{margin-left:auto;font-size:11px;font-weight:900;padding:1px 8px;border-radius:5px;background:var(--aubg);color:#8a6510}
+.bh .bt.new{background:var(--red-bg);color:var(--red-ink)}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:12px 13px}
+.fx{min-width:0}
+.fx i{display:block;font-style:normal;font-size:11.5px;font-weight:800;color:var(--sub);word-break:keep-all}
+.fx b{display:block;font-size:17px;font-weight:900;letter-spacing:-.3px;word-break:keep-all}
+.fx span{font-size:11.5px;font-weight:800}
+.fx.w span{color:var(--red-ink)}
+.fx.l{text-align:right}
+.fx.l b{color:var(--sub);font-weight:700}
+.fx.l span{color:var(--sub)}
+.mid{text-align:center;font-size:11px;font-weight:900;color:#b4b8c5}
+.how{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:0 13px 11px}
+.how .m{font-size:13.5px;font-weight:900}
+.how .rt{font-size:12.5px;font-weight:800;color:var(--sub);font-variant-numeric:tabular-nums}
+.note2{font-size:12.5px;color:var(--sub);padding:7px 13px;background:var(--soft);border-top:1px solid var(--line);word-break:keep-all}
+
+/* 탭2: 시즌 타임라인 */
+.tl{position:relative;padding-left:18px}
+.tl:before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.ev2{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.ev2+.ev2{margin-top:8px}
+.ev2:before{content:"";position:absolute;left:-17px;top:14px;width:10px;height:10px;border-radius:50%;background:#c4c6cf;border:2px solid var(--bg)}
+.ev2.num:before{background:var(--num)}
+.ev2.cup:before{background:var(--cup)}
+.ev2.iss:before{background:var(--red)}
+.ev2 .hd{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.ev2 .d{font-size:12px;font-weight:900;color:var(--sub);font-variant-numeric:tabular-nums}
+.ev2 .t{font-size:14.5px;font-weight:900;letter-spacing:-.2px;word-break:keep-all;margin-top:2px}
+.ev2 .pl{font-size:12px;color:var(--sub);font-weight:700;word-break:keep-all}
+.ev2 ul{list-style:none;margin-top:6px;display:flex;flex-direction:column;gap:3px}
+.ev2 li{font-size:13px;word-break:keep-all;padding-left:12px;position:relative}
+.ev2 li:before{content:"";position:absolute;left:2px;top:9px;width:4px;height:4px;border-radius:50%;background:#b4b8c5}
+.ev2 li b{font-weight:900}
+.ev2.iss{border-left:3px solid var(--red)}
+
+/* 공통 태그 */
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.tag{font-size:11px;font-weight:800;padding:1px 7px;border-radius:5px;background:#eef0f4;color:var(--sub)}
+.tag.n{background:var(--numbg);color:var(--num)}
+.tag.c{background:var(--cupbg);color:var(--cup)}
+.tag.t{background:var(--red-bg);color:var(--red-ink)}
+.tag.au{background:var(--aubg);color:#8a6510}
+
+/* 탭3: 일정 */
+.list{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.row{display:grid;grid-template-columns:70px 1fr auto;gap:10px;align-items:center;padding:11px 12px;border-top:1px solid var(--line)}
+.list>.row:first-child{border-top:0}
+.row.num{box-shadow:inset 3px 0 0 var(--num)}
+.row.cup{box-shadow:inset 3px 0 0 var(--cup)}
+.row.on{background:#fff7f8}
+.row.tbd .dt{color:var(--sub)}
+.dt{font-variant-numeric:tabular-nums;font-weight:900;font-size:15px;line-height:1.2;word-break:keep-all}
+.dt small{display:block;font-size:11px;color:var(--sub);font-weight:700}
+.ev{min-width:0}
+.ev .nm{font-size:14.5px;font-weight:800;word-break:keep-all}
+.ev .sb{font-size:12.5px;color:var(--ink);font-weight:700;word-break:keep-all}
+.ev .pl{font-size:12px;color:var(--sub);font-weight:700;word-break:keep-all}
+.st{font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.st.pre{background:#eef0f4;color:var(--sub)}
+.st.soon{background:var(--red-bg);color:var(--red-ink)}
+.st.end{color:var(--sub);border:1px solid var(--line)}
+.st.tbd{color:var(--sub);border:1px dashed #c9ccd6}
+.iss{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:10px;padding:11px 13px;display:flex;flex-direction:column;gap:4px}
+.iss+.iss{margin-top:8px}
+.iss b{font-size:15px;font-weight:900;letter-spacing:-.2px;word-break:keep-all}
+.iss p{font-size:13px;color:var(--ink);word-break:keep-all}
+.iss .q{font-size:12.5px;color:var(--red-ink);font-weight:800;word-break:keep-all}
+
+/* 랭킹 배지 */
+.rk{display:inline-flex;align-items:center;font-size:11px;font-weight:900;padding:0 6px;border-radius:5px;background:#eceef3;color:var(--ink);font-variant-numeric:tabular-nums;vertical-align:2px;margin-left:5px;white-space:nowrap;line-height:17px}
+.rk.c{background:var(--au);color:#fff}
+.fx.l .rk{margin-left:0;margin-right:5px}
+
+/* 탭4: 챔피언·랭킹 */
+.dvc{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.dvc+.dvc{margin-top:10px}
+.dvh{display:flex;align-items:baseline;gap:8px;padding:9px 13px;background:var(--soft);border-bottom:1px solid var(--line)}
+.dvh b{font-size:14.5px;font-weight:900}
+.dvh small{font-size:11.5px;color:var(--sub);font-weight:700}
+.dvh .nb{margin-left:auto;font-size:11px;font-weight:900;padding:1px 8px;border-radius:5px;background:var(--red-bg);color:var(--red-ink);white-space:nowrap}
+.chp{display:flex;align-items:center;gap:10px;padding:11px 13px;border-bottom:1px solid var(--line)}
+.chp .belt{flex:none;width:30px;height:30px;border-radius:8px;background:var(--au);color:#fff;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center}
+.chp .belt.none{background:#d5d7de}
+.chp .who{min-width:0}
+.chp .who b{display:block;font-size:16px;font-weight:900;letter-spacing:-.3px;word-break:keep-all}
+.chp .who span{font-size:12px;color:var(--sub);font-weight:700;word-break:keep-all}
+.chp .rec{margin-left:auto;flex:none;font-size:12.5px;font-weight:900;color:var(--sub);font-variant-numeric:tabular-nums}
+.rl{list-style:none}
+.rl li{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:center;padding:6px 13px;font-size:13px;border-top:1px solid #f0f1f4}
+.rl li:first-child{border-top:0}
+.rl .n{font-weight:900;color:var(--sub);font-variant-numeric:tabular-nums}
+.rl .p{min-width:0;word-break:keep-all}
+.rl .p b{font-weight:800}
+.rl .p span{color:var(--sub);font-size:12px;font-weight:700;margin-left:4px}
+.rl .r{font-size:12px;color:var(--sub);font-weight:700;font-variant-numeric:tabular-nums}
+.rl li.hot{background:#fff7f8}
+
+/* 하단 */
+.ft{flex:none;background:var(--card);border-top:1px solid var(--line);padding:8px 14px;font-size:12px;color:var(--sub);display:flex;align-items:center;gap:10px}
+.ft .msg{min-width:0;word-break:keep-all}
+.ft .msg b{color:var(--ink)}
+.ft .asof{margin-left:auto;flex:none}
+
+[hidden]{display:none!important}
+/* 갤러리 밖 차단 화면 */
+.gate{display:none;height:100%;min-height:300px;align-items:center;justify-content:center;padding:20px;background:var(--bg)}
+.blocked .app{display:none}
+.blocked .gate{display:flex}
+.gate .in{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 22px;max-width:420px;width:100%;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+.gate .logo{width:64px;height:64px}
+.gate b{font-size:17px;letter-spacing:-.3px;word-break:keep-all}
+.gate p{font-size:13.5px;color:var(--sub);word-break:keep-all}
+.gate a{margin-top:8px;display:inline-block;background:var(--top1);color:#fff;text-decoration:none;font-weight:800;font-size:14px;padding:9px 18px;border-radius:999px}
+.gate a[href=""]{display:none}
+
+@media (max-width:640px){
+ .top{padding:10px 12px 0}
+ .t1{flex-wrap:nowrap;gap:8px}.t1 h1{font-size:16px;white-space:nowrap;gap:6px}.t1 h1 .logo{width:28px;height:28px}.rng{font-size:11px;padding:1px 7px;white-space:nowrap}.next{font-size:12.5px;margin-top:8px}
+ .stat{display:none}
+ .tab{font-size:13px;padding:8px 2px 9px}.tab small{display:none}
+ .pin{padding:10px 10px 16px}
+ .fx b{font-size:15px}
+ .row{grid-template-columns:58px 1fr auto;gap:8px;padding:10px}
+ .kpi b{font-size:17px}
+ .ft .asof{display:none}
+}
+</style>
+<script>
+/* 디시인사이드 게시글 iframe 안에서만 표시. 그 외(주소 직접 접속, 다른 사이트 iframe)는 갤러리 안내 화면 */
+(function(){
+ var OK=/(^|\.)dcinside\.com$/i;
+ function host(u){try{return new URL(u).hostname}catch(e){return ''}}
+ var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+ var ops=/[?&]ops\b/.test(location.search.replace(/&(amp;)+/g,'&'));   // 운영용 미리보기: 주소 뒤에 ?ops
+ var ok=false;
+ if(local||ops)ok=true;
+ else{var framed=false;try{framed=window.top!==window.self}catch(e){framed=true}
+  if(framed){var ao=location.ancestorOrigins;
+   if(ao&&ao.length){ok=true;for(var i=0;i<ao.length;i++){if(!OK.test(host(ao[i])))ok=false}}
+   else ok=OK.test(host(document.referrer))}}
+ window.__DC_OK=ok;window.__DC_LOCAL=local;
+ if(!ok)document.documentElement.classList.add('blocked');
+})();
+</script>
+</head>
+<body>
+<div class="gate"><div class="in"><img class="logo" src="data:image/webp;base64,UklGRmgMAABXRUJQVlA4WAoAAAAQAAAAbwAAbwAAQUxQSAUFAAAB8ETbtmnb1rbV1ts4tm3bxrVt27Zt27Zt27btu22O1moNTKw5+uwzdgIRMQG4alEr3nkZseKdF2udGUaLoRhGrbStAKff/5l3PhHYATjrCa98xHmAw8yaZO4dDn3Pdkkb33osTvgQJenjp2CsW3McAI76tZiZ0l/v9GcxIql/X3+H/Q4+EIC1Bvtf90GP/5N6SWJICo324j/+t2zZ9+7SwVpixR77N0lKjWemxlPjP7SjWUvwEin7PjVLZpK5Xa+Dt8NxDUVqWPZxNfOGvJu9hg59CaUVhn3+rByMue1i80a4XUep4UPvQWlEhw8qKiA3HWulCTvg+pGsQKGPo7P5sw7n/JepKlOPRGfz5sBNVylVJ4P3RClzZY6dnhZK1UrqiYDb3JgDl/9QSdVL6ounAz4nDhz5Riqomhla84RdUcocFMeOD/6XFKo9pN/eGvBSWwdc+wdSrzlkSJ+6HHCrqQBHv0WK1HxmKt50DOD1OPyh/xdD8xvUysfuDi91WMFZX5NC8x3ST68DeA0FuP8mBTXvDPH1R6DYYI5d3y2FWpjU/+4GlIEcR/1AQbWRIb1xJ/ggjjN/p17tzNB3joUP0OHc/yvU1NC/LkM3M8d5KxRqbK/114fPyHHC/xRqbmjDDeAzKTj8dwo1OLXlBvAZmO/6DYWanFp/OXxpHV6r7Wp06N8noCyl4LYKNbvXj3cxm67YocuY7VLotfCprOCjCrW8113h0zhuq1DTM/9/lJVJxfb9t7JtCn0Y3STH4xRqfc/bwMcZDvwvs3Fk6s97mY3p8HiF2h96DHzEsOsfmQsg+e89zAA4bi5qEYYeBAes2CcYCyH1p11hKDh6vTgIJbZB1M3hcHuwQrNnJpU5CCWRdfT8ZCko+CwHoQanSImsgdx0AgoOX6EcoLGh+8NxzUwNSrEh/BwcL1A/VA7FilL/ORD4sGKY4amKmbwCu/5EORCHqjv0IByyTByGOUK24rW45tahxBE1IvWTHW+twcbPKkc4Luv4k9+8lhpZx38PvcUQrKxKats1bpHU4qS2Xu0WEitgzIpsDSeIs5qa1dxqmJqpSrZd/YZ9E6hKqU2XHLWyNpKcQbWpP++820+Udc136o874sOKxRF6r9mT1S+SxwLn9+QCuT7KTt9RLIrUfw+B41GLI/gBeLED/slcEKmbweF4pmIxBP+2pxnMDlmeXAx6DByA45GKRZBcfoAZACs7fF+xAEKPgmO04IzNzOaFfuqG8Y57qGfjmFsvRpkAx/PUs23b9Wg4JpvjuVK2rNdr4TYFrOBhWxXNYq93l2KYvuB6/1CwTZl6i6NgqR0O+7zUZ4N66ekww9IduM+/JPbZFEbqf7dBMcyyFBzwuB9Kigi2gRmSPn4C3DBjB3a64Tv+I0nZR5KcJ2ZQ2v7ZawKO2VsH4JAbvvS7qzQ++sgkayOjpyT99vlnAFYwqHkHAMdf//Fv/fKyjZqcEdFHBEkOQGb0EanRtd97ztV2Aaxg+OJuGD3gjOve49Xv/MYftvaanuNziSSpibn68y++1QkA4MVQpxX3Yhi/07Hn3fy+j338k177+S99918rl6/S7Ncs+9WX3/v0x9/r4n0AwNwNlVvxrhim3mG/gw88+OJrXeOa17z69W51p/s98OEPe9jDHvagh9ztDre67tWvffEhB+6Gie4Fc2tmxbtRVFm6riuGRpqZFSvjfcmllGJmuMpPAFZQOCA8BwAAUCEAnQEqcABwAD5hJo9FJCIhGNpmXEAGBLGEOADBnB7SuHq9Bt6fMB5uXpK3kneJf7r51GYu/QB4IJJXXYvm3+w41dKbju9ELOu9U+wJ/KP6n/zOwt6F/6crO0p74outaTEupoME9CwhoENkfVXGe9c8Vr16+Wnp2gUdeMv/dP0eR/2RBoesVaS95OYEeRDf3h6Y207KbH/v4rTQKp9D5Na5oXUaaX2oT+5ABMR/WFr69oYNBfk0GmkeDFG6FzC4ISihukfrHLxDGSr4EnXul1MfLtCVwWRzuimZyqkdTkA45zSIhzdM6UIDZbqQ8tP7z9dBd2eWx2rKMdVYHFQ/pNKIf/S1r3B7pFD/e5Nj6hxg6AAA/uQlgdv+5pkH91o6Py//XxjocLnoeXsLPpi7PX6H4vmS9MkuJbsLQd1CrIsUWNUYRYWXrv3X/6loivQZjVnqR4zgosx6lIHSwEmIj4VVZNTwkdAMFjptAADoZ8frGrgfriF5oP0wEf+xmto0kcdH//6zr/wOmQhOtrw5vvNXS5D5aeH5H5Ff/uj0ACe/5KTkK+FiXldg6HqR6mxo6fbOXksfB18C9/TfU23lMPonbL2FFZL9bx4NohX8PANjt70XBFx3Jocl6NyLY0Y8CroDOKq0HubCpC/1IfxD9sX7+tKQUpQMtNG58MsBwJ68QI6OuiA+PFI5T/retxE+uuIIw7qSFXtL87pIwWVfApeSPrPkbEqh7tO6v1NEl6ES4pRqNFC0LrkadX6XqqH6ZiuhG69xEMEh0bBOsKY8DycATipjtBPh2LEN9ABZtV61zSc2/D5f0KAS9RmkpHpaiW4eHIQJcTP/QBoOCEy24MsYH9I8/isXFp0Q29qU/s0aLugljjoCysu1aPIs1wnNpjc5fahOC27mdLrn0/VWGpA0cbXquFu9MKHjsltKANbU4ZvmYNh3fHeDRh7rVAPDJ3/rQEHEv+DnzIzsnOi8khiV6MBHeAmWVjjEPGbjKCGxgpOlefmagPsUUOPQVTuCNjcZljeB2P/m+xFLHlk9W7LcHK3SHMRWs7s9POHwm+J9ZbYAShSimegF0zQ1PRXzR/MCwGtDw/MwREP8pgtws/PCYPp0VnjsQBn367J1E4/uVfrQQDRXTOZPPKFdO9PeU6aeS1n8pENR6J306QM//9/y91qmfBr1qf+MX5BK+OtKibxhpcvy/5xZvTd1ushkegsYQr/+RWXA57qsokXiKbhVUT6n46uu2vI9wyGavmtpTvkV3deA7qLPWwnkHbGxrckIPzH+nUPFcnlJdxxLavepS/T3te6Qf3HyrFVPNG0H8XuEbYlHnIKYUfFIFgW3+hWquqK+ezWb2zqc98VEVCT0xyFgM//UmeJPpFkvJtergKDB8r/lzLHByz9DOIgkD2mCyfGZ8WQBLSSzmZiFJhUJ7t0NOyLXxPnVF9+lpuFzRmPZtBZTWtqvOYOxV/5f2Z22Gl2yKidE4z9Qdb5HKiRoHdWu61h4cRdb+A85YU35YIR57nyWH5yyB44zBPmGvfa/GfqJzaHpa8pDfdUKw9fuUpQprvYn8U2gv1hn5tY6En/oTvM4NhlzxuwvVO7uC+i8+cBIf5rFAoyj/ASV2bz/Xu0P9Zf+RyBXOG1ROXcrRvn8OH8NQrgNj371Q2qqDEAoDlyAxaW+FuBhUmbdi9iNkQ9DgNzDON9QaoVD8iy5bGl8NTlrSGT0Q4HmHY54ZinPZLuIrQrRPmD7Bu5XAc18ecagswnLTfAghpzfQWhPiUiVGhz9t4kWxLxrtsuqeWPiDAm26YX6nLOQUBUke/rA97rxpdq6jzvjcCISN4mRCf9NvXa3Au2E8ygrKXIDMg3kfEEMF2q0EeOSP49EwCtrGeEMj0FfxcRWP0FlOr1TLpC5yLSM6E8GvvfXQqBrQ2az0d/Ri0lC+tiMbW8ycImnaclCoWPM1xLLnP5Sfz+2d6m0A2R3wz+s59P1ZSkzqMY83cYg+M1xdebKDnL7HEKo1LfTZCLPkievB+SQtDPP5V6aXobXAsMVP0rFfiE4dnwS/6GkJIDvdROg0O7e2v3iUqtZlK/b9IR7xHqjKjxBkUHt0mzBAwChiqb2KuvAVuzgsLjI7NQIGa7mpEuAinSpyMUz8IZk1T99hvVrR+udKQzXic/QKsP5enXqln1493ns60pwCk+sc//dZKBcwKOZt/jGq27gSYfWnX0gz9DAMkL+mikDdwyuyrtn69D0OhgOY+DanudTzVJUjurnS4E7wLjNB8guNQi+v5319pO2nBj7OxWoYIjmquR1XCywKsYUebDlkHbwZeonleBH63pkAdc/9SDaDeRZ2FiH7cEuxduP3M+7JkJL6WKVXAFCOVmvHQd32Gr+0DPfDGLodls3LBW5l4Hty0WsMV4Ogr2maJPgjBHItF+eWIupJzix4gL5/fLUOjoJOjkXprP/f0e8C0ihuvP8P4oAAA==" alt="" width="64" height="64"><b>이 정보는 디시인사이드 갤러리에서만 볼 수 있어요</b><p>블랙컴뱃 결산·일정 정리는 갤러리 게시물에서 확인할 수 있어요.</p><a id="gateLink" href="" target="_blank" rel="noopener">갤러리에서 보기</a></div></div>
+<div class="app">
+ <div class="top">
+  <div class="t1">
+   <h1><img class="logo" src="data:image/webp;base64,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" alt="" width="32" height="32">블랙컴뱃 <em>2026</em> 결산</h1>
+   <span class="rng">결과 · 랭킹 · 2027 일정</span>
+   <span class="sp"></span>
+   <div class="stat" id="stat"></div>
+  </div>
+  <div class="next" id="next"></div>
+  <div class="tabs" role="tablist" aria-label="보기 선택">
+   <button class="tab" role="tab" data-v="res" type="button">BC17 결과</button>
+   <button class="tab" role="tab" data-v="sea" type="button">2026 시즌</button>
+   <button class="tab" role="tab" data-v="sch" type="button">2027 일정</button>
+   <button class="tab" role="tab" data-v="chp" type="button">챔피언<small>랭킹</small></button>
+  </div>
+ </div>
+ <div class="panel" id="panel" role="tabpanel"></div>
+ <div class="ft"><span class="msg">새 대회·대진이 발표될 때마다 <b>이 게시물</b>에 업데이트돼요</span><span class="asof" id="asof"></span></div>
+</div>
+
+<script>
+/* 차단 화면 버튼: iframe 주소의 ?g=갤러리ID&no=글번호 (마이너 갤러리는 &t=m) 로 연결 */
+(function(){try{var q=new URLSearchParams(location.search.replace(/&(amp;)+/g,'&')),g=q.get('g')||'',n=q.get('no')||'',a=document.getElementById('gateLink');
+ if(!a||!/^[A-Za-z0-9_]{1,40}$/.test(g))return;
+ var b='https://gall.dcinside.com/'+(q.get('t')==='m'?'mgallery/':'')+'board/';
+ if(/^\d{1,12}$/.test(n)){a.href=b+'view/?id='+g+'&no='+n;a.textContent='게시글에서 보기'}else a.href=b+'lists/?id='+g}catch(e){}})();
+
+
+/* ================= 업데이트할 부분 =================
+   ASOF: 마지막 업데이트 시각(한국시간)
+   RANK_ASOF: 랭킹 기준. 블랙컴뱃 공식 홈페이지 랭킹(blackcombat-official.com) 기준
+     - 홈페이지에 기준일 표기가 없어 '확인한 날짜'로 적음. BC17 결과는 반영된 상태
+   순위 칸 표기: 'C' 챔피언 / '3' 3위 / null 랭킹 밖(표시 안 함)
+   RES: 블랙컴뱃 17 경기 결과. 순서대로 메인 → 1경기. part로 2부/1부 구분
+     - wn/ln: 링네임(없으면 ''), w/l: 이름, title: 1이면 타이틀전, belt: 'keep' 방어 / 'new' 새 챔피언
+     - r(라운드)·t(시간)가 null이면 방식만, sc가 있으면 판정 점수 표시
+   SEASON: 2026 시즌 타임라인. k: 'num' 넘버링 / 'cup' 블랙컵 / 'iss' 이슈
+   SCH: 2027 일정. d가 null이면 '미정'으로 표시, dl은 미정일 때 날짜 칸 글자
+   OTHER_ON: 1로 바꾸면 2027 일정 탭 아래에 타단체 참고 일정이 나와요(기본 0 = 숨김)
+     - 갤러리 '타단체 언급' 공지 시범 운영 중이라 기본은 꺼 둠
+   POINT: 관전 포인트 카드 [제목, 내용, 질문]
+   CHAMP: 체급별 [체급, 체중, 챔피언 링네임, 이름, 전적, 비고(새 챔피언 등), [[링네임,이름,전적],...1~5위]] */
+const ASOF='12월 15일(화) 오후 7시';
+const RANK_ASOF='블랙컴뱃 공식 홈페이지 · 12/15 확인 · BC17 반영';
+const RES={ev:'블랙컴뱃 17: VANTABLACK',date:'2026년 11월 21일(토)',venue:'서울 고척스카이돔',fights:[
+ {part:2,pos:'메인',dv:'밴텀급 타이틀전',title:1,belt:'keep',wn:'투신',w:'김재웅',wr:'C',ln:'Mr. Perfect',l:'강경호',lr:'2',m:'서브미션 (리어네이키드 초크)',r:1,t:'2:38',main:1,
+  note:'UFC 출신 강경호를 1라운드에 잡아내며 타이틀 2차 방어 성공'},
+ {part:2,pos:'코메인',dv:'계약체중 -89kg',wn:'',w:'크리스 리벤',wr:null,ln:'섹시야마',l:'추성훈',lr:null,m:'스플릿 판정',sc:'29-28 · 28-29 · 29-28',
+  note:'추성훈의 은퇴전. 2010년 UFC 116에서 졌던 리벤과 다시 붙었지만 판정패로 22년 커리어를 마무리'},
+ {part:2,pos:'13경기',dv:'페더급 타이틀전',title:1,belt:'keep',wn:'시라소니',w:'방성혁',wr:'C',ln:'아레스',l:'김태균',lr:'1',m:'TKO (펀치·파운딩)',r:1,t:'3:02',
+  note:'무패 챔피언, 랭킹 1위 도전자를 1라운드 TKO로 꺾고 방어 성공'},
+ {part:2,pos:'12경기',dv:'페더급',wn:'붉은매',w:'지혁민',wr:'2',ln:'싸이코',l:'빅토르 우구',lr:'3',m:'KO (펀치)',r:1,t:'0:24',
+  note:'레프트 카운터 한 방으로 끝났지만, 심판 중지 이후 추가 가격이 있었다는 논란이 나왔어요'},
+ {part:2,pos:'11경기',dv:'미들급 타이틀전',title:1,belt:'new',wn:'플라밍고',w:'박정민',wr:'C',ln:'킹콩',l:'오일학',lr:'1',m:'TKO (펀치·파운딩)',r:1,t:'0:20',
+  note:'챔피언 오일학을 20초 만에 꺾고 제3대 미들급 챔피언 등극'},
+ {part:2,pos:'10경기',dv:'라이트급 타이틀전',title:1,belt:'keep',wn:'캡틴 코리아',w:'정한국',wr:'C',ln:'영보스',l:'박어진',lr:'3',m:'판정 (연장 라운드)',r:null,t:null,
+  note:'연장까지 가는 접전 끝에 방어 성공'},
+ {part:2,pos:'9경기',dv:'플라이급 타이틀전',title:1,belt:'keep',wn:'우마왕',w:'우성훈',wr:'C',ln:'인디언킹',l:'가브리에우 호드리게스',lr:'1',m:'만장일치 판정',r:null,t:null,
+  note:'7월에 딴 벨트 첫 방어 성공'},
+ {part:2,pos:'8경기',dv:'웰터급 타이틀전',title:1,belt:'new',wn:'헌츠맨',w:'술탄 오마로프',wr:'C',ln:'레오파드',l:'루안 산티아고',lr:'1',m:'서브미션 (리어네이키드 초크)',r:2,t:'2:50',
+  note:'바레인의 무패 파이터(10전 10승)가 챔피언 산티아고를 잡고 새 웰터급 챔피언'},
+ {part:1,pos:'7경기',dv:'페더급',wn:'',w:'오르차 구다예프',wr:null,ln:'',l:'방재혁',lr:null,m:'만장일치 판정',r:null,t:null,note:''},
+ {part:1,pos:'6경기',dv:'라이트급',wn:'다게르',w:'알리 가지예프',wr:'1',ln:'수부타이',l:'난딘에르덴',lr:'2',m:'만장일치 판정',r:null,t:null,note:'라이트급 1·2위 맞대결'},
+ {part:1,pos:'5경기',dv:'플라이급',wn:'바이퍼',w:'김성웅',wr:null,ln:'',l:'토마스 아시스',lr:null,m:'서브미션 (리어네이키드 초크)',r:1,t:'3:07',note:''},
+ {part:1,pos:'4경기',dv:'밴텀급',wn:'무사',w:'타케나카 다이치',wr:'1',ln:'백사자',l:'아이데미르 카즈베코프',lr:'4',m:'서브미션 (리어네이키드 초크)',r:2,t:'2:21',note:''},
+ {part:1,pos:'3경기',dv:'라이트급',wn:'',w:'김정균',wr:null,ln:'',l:'황도윤',lr:null,m:'TKO (파운딩)',r:'연장',t:'3:51',note:''},
+ {part:1,pos:'2경기',dv:'페더급',wn:'',w:'이도겸',wr:null,ln:'',l:'플라비오 산토스',lr:null,m:'판정 (연장 라운드)',r:null,t:null,note:''},
+ {part:1,pos:'1경기',dv:'밴텀급',wn:'',w:'신창현',wr:null,ln:'언더독',l:'박성준',lr:null,m:'KO',r:1,t:'0:47',note:''}
+]};
+const SEASON=[
+ {k:'iss',d:'1월',t:'카스트루 계약 분쟁',body:['웰터급 \'노블레스\' 미우송 카스트루가 FA라며 해외 단체(ACA) 이적을 추진','블랙컴뱃은 전속 계약 선수라고 밝혔고, ACA는 연락을 받고 협상을 중단했다고 답변']},
+ {k:'num',d:'1/31',t:'블랙컴뱃 16: EXODUS',pl:'인천 인스파이어 아레나',tags:['넘버링','타이틀전 4'],body:['<b>유료 관중 1만 명 돌파</b> · 국내 MMA 단체 첫 기록','밴텀급: 김재웅, 타케나카 다이치에 2R TKO승','페더급: 방성혁, 루카스 벤토에 판정승','라이트급: 정한국, 플라비오 산토스에 3R 서브미션승','플라이급: 고마키네 다카히로, 가브리에우 호드리게스에 2R 서브미션승','메인: 김태균 vs 아딜렛 누르마토프 (3R 판정)']},
+ {k:'cup',d:'3/14 ~ 4/25',t:'블랙컵 시즌1 8강',pl:'국가대항전 · 팀당 7경기',tags:['블랙컵'],body:['대한민국α <b>3 : 4</b> 미국','브라질 2 : <b>5</b> 일본','중국 0 : <b>7</b> 몽골','대한민국Ω <b>4</b> : 3 유라시아']},
+ {k:'iss',d:'6/14',t:'브레이킹다운 대항전 취소',body:['일본 후쿠오카에서 열기로 한 대항전이 대회 나흘 전 전면 취소','블랙컴뱃은 상대 측 과실이라고 공식 발표']},
+ {k:'cup',d:'7/26',t:'블랙컵 4강 · 대한민국Ω vs 몽골',pl:'서울 잠실학생체육관',tags:['블랙컵','타이틀전'],body:['<b>몽골 4</b> : 3 대한민국Ω → 몽골 결승 진출','플라이급 타이틀전: 우성훈, 고마키네에 판정승 → <b>제4대 플라이급 챔피언</b>']},
+ {k:'cup',d:'8/29',t:'블랙컵 4강 · 미국 vs 일본',tags:['블랙컵'],body:['<b>미국 4</b> : 3 일본 → 미국 결승 진출']},
+ {k:'num',d:'11/21',t:'블랙컴뱃 17: VANTABLACK',pl:'서울 고척스카이돔',tags:['넘버링','타이틀전 6'],body:['<b>2만1177석 55분 만에 매진</b> · 국내 격투기 최다 관중','새 챔피언: 웰터급 헌츠맨(술탄 오마로프), 미들급 플라밍고(박정민)','추성훈 은퇴전 판정패','폐회사에서 1월 블랙컵 결승 전 상장 계획 발표','자세한 결과는 BC17 결과 탭에서']}
+];
+const SCH=[
+ {d:'2027-01-16',ev:'블랙컵 시즌1 결승',nm:'미국 vs 몽골',sb:'국가대항전 결승 · 첫 블랙컵 우승국이 정해져요',pl:'몽골 울란바토르',k:'cup',tags:['블랙컵','결승']},
+ {d:null,dl:'1/16 전',ev:'블랙컴뱃 상장',nm:'블랙컴뱃 상장 (예정)',sb:'검정 대표가 블랙컵 결승 전 상장을 예고. 정확한 날짜는 미발표',pl:'',k:'',tags:['예정']},
+ {d:null,dl:'결승 후',ev:'블랙컵 시즌2',nm:'블랙컵 시즌2 시작',sb:'시즌1 결승이 끝나는 대로 바로 시작한다고 예고',pl:'',k:'cup',tags:['블랙컵','예정']},
+ {d:null,dl:'미정',ev:'블랙컴뱃 18',nm:'블랙컴뱃 18 / 2027 국내 첫 대회',sb:'날짜·장소·대진 모두 미발표',pl:'',k:'num',tags:['넘버링','미정']}
+];
+const OTHER_ON=0;
+const OTHER=[
+ {d:'2026-12-19',nm:'ZFN 05',pl:'인천 인스파이어 아레나'},
+ {d:'2026-12-26',nm:'로드FC FIGHT X-MAS',pl:'서울 도무스 압구정'},
+ {d:'2026-12-31',nm:'Super RIZIN 6',pl:'일본 나고야'},
+ {d:'2027-03-21',nm:'로드FC 080',pl:'서울 장충체육관'},
+ {d:'2027-03-27',nm:'Road to UFC 시즌6 개막',pl:'일본 나고야'}
+];
+const POINT=[
+ ['블랙컵 첫 우승국은?','결승이 몽골 홈인 울란바토르에서 열려요. 4강에서 둘 다 4:3으로 올라온 미국과 몽골의 맞대결이에요.','몽골 홈 이점, 얼마나 클까?'],
+ ['새 챔피언들의 첫 방어전','웰터급 헌츠맨(술탄 오마로프)과 미들급 플라밍고(박정민)가 고척돔에서 벨트를 땄어요. 다음 도전자는 아직 발표 전이에요.','누가 먼저 도전장을 낼까?'],
+ ['블랙컴뱃 18은 언제?','2027 국내 첫 대회는 아직 날짜·장소가 나오지 않았어요. 검정 대표는 횟수보다 대회 전 프로모션을 먼저 만들겠다고 했어요.','고척돔 다음 무대는 어디일까?']
+];
+const CHAMP=[
+ ['플라이급','56.7kg','우마왕','우성훈','14-4-0','7월 등극',[['인디언킹','가브리에우 호드리게스','7-2-0'],['보로클','바얀두렌','5-2-0'],['윤방관','윤호영','7-6-1'],['크로커다일','엘리아스 다 크루즈','18-4-1'],['김관장','김성재','9-10-1']]],
+ ['밴텀급','61.3kg','투신','김재웅','17-8-0','',[['무사','타케나카 다이치','19-4-1'],['Mr. Perfect','강경호','19-12-0'],['쿠르드 이글','루슬란 아무예프','12-0-0'],['백사자','아이데미르 카즈베코프','15-3-0'],['펜리르','다니야르 토이추베크','12-0-0']]],
+ ['페더급','65.8kg','시라소니','방성혁','9-0-0','',[['아레스','김태균','12-4-0'],['붉은매','지혁민','9-1-0'],['싸이코','빅토르 우구','26-9-0'],['울프킹','아딜렛 누르마토프','14-3-0'],['코리안 모아이','김민우','13-2-0']]],
+ ['라이트급','70.4kg','캡틴 코리아','정한국','15-11-2','',[['다게르','알리 가지예프','6-0-0'],['수부타이','난딘에르덴','19-12-0'],['영보스','박어진','11-3-1'],['직쏘','문기범','14-9-0'],['라이언킹','추카 윌리스','18-7-0']]],
+ ['웰터급','77.1kg','헌츠맨','술탄 오마로프','10-0-0','BC17 새 챔피언',[['레오파드','루안 산티아고','24-9-0'],['킹콩','오일학','6-5-0'],['동백','진태호','13-9-0'],['사무라이','패트릭 켈빈','10-3-0'],['엄지장군','여동주','5-1-0']]],
+ ['미들급','84kg','플라밍고','박정민','10-2-0','BC17 새 챔피언',[['킹콩','오일학','6-5-0'],['짱돌','차정환','15-5-3'],['타노스','에두아르두 가르봉','17-6-1'],['람로','함자트 차파노프','17-5-0'],['디멘터','딜런 오설리번','7-3-0']]],
+ ['헤비급','','','','','',[['빅가이','양단겸','16-6-0'],['맘모스','김명환','11-4-0'],['보스베이비','리처드 제이코비','10-3-1'],['잭팟','오셰이 조던','6-3-0'],['무칼리','우넹후','2-0-0']]],
+ ['여성부','','','','','',[['짱구','전수민','2-1-0'],['고스트','홍예린','5-6-0'],['바비','히라타 아야네','4-3-0'],['Libby','조은비','1-7-0']]]
+];
+/* =================================================== */
+
+const DOW=['일','월','화','수','목','금','토'];
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+/* 한국시간 기준 오늘 날짜(자정)와의 일수 차 */
+function todayKST(){const k=new Date(Date.now()+9*3600e3);return Date.UTC(k.getUTCFullYear(),k.getUTCMonth(),k.getUTCDate())}
+function dday(d){const [y,m,dd]=d.split('-').map(Number);return Math.round((Date.UTC(y,m-1,dd)-todayKST())/864e5)}
+function md(d){const [y,m,dd]=d.split('-').map(Number);return m+'/'+dd}
+function dow(d){const [y,m,dd]=d.split('-').map(Number);return DOW[new Date(Date.UTC(y,m-1,dd)).getUTCDay()]}
+function ddLabel(n){return n>0?'D-'+n:n===0?'D-DAY':'종료'}
+function rk(v){if(v==null||v==='')return'';return v==='C'?'<span class="rk c">C</span>':'<span class="rk">#'+esc(v)+'</span>'}
+const TAGC={'넘버링':'n','블랙컵':'c','결승':'t','타이틀전':'au','예정':'','미정':''};
+function tags(a){return a&&a.length?'<div class="tags">'+a.map(x=>'<span class="tag '+(TAGC[x.replace(/ \d+$/,'')]||'')+'">'+esc(x)+'</span>').join('')+'</div>':''}
+
+/* ---------- 상단 ---------- */
+function renderTop(){
+ const titles=RES.fights.filter(f=>f.title).length;
+ document.getElementById('stat').innerHTML='<span>2026 넘버링 <b>2</b></span><span>블랙컵 <b>6</b>경기</span><span>최다 관중 <b>21,177</b></span>';
+ const nb=document.getElementById('next');const nx=SCH.filter(x=>x.d&&dday(x.d)>=0)[0];
+ if(!nx){nb.innerHTML='<span class="k">NEXT</span><span class="m">다음 대회 일정 발표 대기 중</span><span class="cd">업데이트 예정</span>';}
+ else{const n=dday(nx.d);
+  nb.innerHTML='<span class="k">'+(n===0?'TODAY':'NEXT')+'</span><span class="m">'+esc(nx.ev)+' · '+esc(nx.nm)+' · '+md(nx.d)+'('+dow(nx.d)+')</span><span class="cd">'+ddLabel(n)+'</span>';}
+ document.getElementById('asof').textContent=ASOF+' 업데이트';
+}
+
+/* ---------- 탭 1: BC17 결과 ---------- */
+function bout(f){
+ const c=el('div','bout'+(f.main?' main':'')+(f.title?' ti':''));
+ c.append(el('div','bh','<span class="pos">'+esc(f.pos)+'</span><span class="dv">'+esc(f.dv)+'</span>'+(f.belt==='new'?'<span class="bt new">새 챔피언</span>':f.belt==='keep'?'<span class="bt">방어 성공</span>':'')));
+ c.append(el('div','vs','<div class="fx w">'+(f.wn?'<i>'+esc(f.wn)+'</i>':'')+'<b>'+esc(f.w)+'</b><span>승</span>'+rk(f.wr)+'</div><div class="mid">VS</div><div class="fx l">'+(f.ln?'<i>'+esc(f.ln)+'</i>':'')+'<b>'+esc(f.l)+'</b>'+rk(f.lr)+'<span>패</span></div>'));
+ const rt=f.sc?esc(f.sc):(f.r?(f.r==='연장'?'연장 라운드':f.r+'라운드')+(f.t?' '+esc(f.t):''):'');
+ c.append(el('div','how','<span class="m">'+esc(f.m)+'</span>'+(rt?'<span class="rt">'+rt+'</span>':'')));
+ if(f.note)c.append(el('div','note2',esc(f.note)));
+ return c}
+function viewRes(){
+ const p=el('div','pin');
+ p.append(el('p','lead','<b>'+esc(RES.ev)+'</b> · '+esc(RES.date)+' · '+esc(RES.venue)+'<br>국내 격투기 역사상 최다 관중 대회. 타이틀전 6경기 포함 모두 15경기예요. 이름 옆 순위는 <b>현재</b> 공식 랭킹이에요.<br><span class="src">※ '+esc(RANK_ASOF)+'</span>'));
+ p.append(el('div','kpi','<div><b>21,177</b><span>입장권 매진 (55분)</span></div><div><b>6</b><span>타이틀전 · 새 챔피언 2</span></div><div><b>15</b><span>전체 경기</span></div>'));
+ p.append(el('div','more','2부 · 메인카드'));
+ RES.fights.filter(f=>f.part===2).forEach(f=>p.append(bout(f)));
+ p.append(el('div','more','1부'));
+ RES.fights.filter(f=>f.part===1).forEach(f=>p.append(bout(f)));
+ return p}
+
+/* ---------- 탭 2: 2026 시즌 ---------- */
+function viewSea(){
+ const p=el('div','pin');
+ p.append(el('p','lead','2026년 블랙컴뱃 넘버링 대회, 블랙컵, 주요 이슈를 순서대로 모았어요. <b>검은 점</b> 넘버링 · <b style="color:var(--cup)">파란 점</b> 블랙컵 · <b style="color:var(--red)">빨간 점</b> 이슈'));
+ const tl=el('div','tl');
+ SEASON.forEach(s=>{
+  const c=el('div','ev2 '+s.k);
+  c.innerHTML='<div class="hd"><span class="d">'+esc(s.d)+'</span>'+(s.k==='iss'?'<span class="tag t">이슈</span>':'')+'</div>'+
+   '<div class="t">'+esc(s.t)+'</div>'+(s.pl?'<div class="pl">'+esc(s.pl)+'</div>':'')+tags(s.tags)+
+   '<ul>'+s.body.map(b=>'<li>'+b+'</li>').join('')+'</ul>';
+  tl.append(c)});
+ p.append(tl);
+ return p}
+
+/* ---------- 탭 3: 2027 일정 ---------- */
+function viewSch(){
+ const p=el('div','pin');
+ p.append(el('p','lead','2027년 블랙컴뱃 일정이에요. 날짜는 <b>한국시간</b> 기준이고, 발표되지 않은 일정은 <b>미정</b>으로 표시했어요.'));
+ const l=el('div','list');
+ SCH.forEach(x=>{const n=x.d?dday(x.d):null;
+  const r=el('div','row'+(x.k?' '+x.k:'')+(x.d?'':' tbd')+(n!=null&&n>=0&&n<=7?' on':''));
+  r.innerHTML='<div class="dt">'+(x.d?md(x.d)+'<small>'+dow(x.d)+'요일</small>':esc(x.dl||'미정')+'<small>날짜 미정</small>')+'</div>'+
+   '<div class="ev"><div class="nm">'+esc(x.nm)+'</div><div class="sb">'+esc(x.sb)+'</div>'+(x.pl?'<div class="pl">'+esc(x.pl)+'</div>':'')+tags(x.tags)+'</div>'+
+   (x.d?'<span class="st '+(n<0?'end':n<=7?'soon':'pre')+'">'+ddLabel(n)+'</span>':'<span class="st tbd">미정</span>');
+  l.append(r)});
+ p.append(l);
+ if(OTHER_ON){
+  p.append(el('div','more','참고 · 연말연초 타단체 일정'));
+  const o=el('div','list');
+  OTHER.forEach(x=>{const n=dday(x.d);
+   const r=el('div','row');
+   r.innerHTML='<div class="dt">'+md(x.d)+'<small>'+dow(x.d)+'요일</small></div><div class="ev"><div class="nm">'+esc(x.nm)+'</div><div class="pl">'+esc(x.pl)+'</div></div><span class="st '+(n<0?'end':n<=7?'soon':'pre')+'">'+ddLabel(n)+'</span>';
+   o.append(r)});
+  p.append(o)}
+ p.append(el('div','more','관전 포인트'));
+ POINT.forEach(([t,b,q])=>p.append(el('div','iss','<b>'+esc(t)+'</b><p>'+esc(b)+'</p>'+(q?'<span class="q">'+esc(q)+'</span>':''))));
+ return p}
+
+/* ---------- 탭 4: 챔피언·랭킹 ---------- */
+function viewChp(){
+ const p=el('div','pin');
+ p.append(el('p','lead','체급별 챔피언과 랭킹 1~5위예요. 전적은 승-패-무 순서예요.<br><span class="src">※ '+esc(RANK_ASOF)+'</span>'));
+ CHAMP.forEach(([dv,kg,cn,ch,cr,nb,ranks])=>{
+  const c=el('div','dvc');
+  c.append(el('div','dvh','<b>'+esc(dv)+'</b>'+(kg?'<small>'+esc(kg)+'</small>':'')+(nb?'<span class="nb">'+esc(nb)+'</span>':'')));
+  c.append(el('div','chp',ch?
+   '<span class="belt">C</span><div class="who"><b>'+esc(cn)+'</b><span>'+esc(ch)+'</span></div><span class="rec">'+esc(cr)+'</span>':
+   '<span class="belt none">–</span><div class="who"><b style="color:var(--sub);font-size:14px">챔피언 없음</b><span>공식 홈페이지 기준 공석</span></div>'));
+  const ul=el('ul','rl');
+  ranks.forEach(([n,nm,rec],i)=>ul.append(el('li','','<span class="n">'+(i+1)+'</span><span class="p"><b>'+esc(n)+'</b><span>'+esc(nm)+'</span></span><span class="r">'+esc(rec)+'</span>')));
+  c.append(ul);
+  p.append(c)});
+ return p}
+
+/* ---------- 탭 전환 ---------- */
+let view='res';
+const VIEWS={res:viewRes,sea:viewSea,sch:viewSch,chp:viewChp};
+const panel=document.getElementById('panel');
+function show(v){const same=v===view;const keep=same?panel.scrollTop:0;view=v;
+ document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===v));
+ panel.innerHTML='';panel.append(VIEWS[v]());panel.scrollTop=keep}
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.v));
+if(window.__DC_OK){renderTop();show('res');setInterval(()=>{renderTop();if(view==='sch')show('sch')},60000)}
+</script>
+</body>
+</html>
