@@ -38,8 +38,16 @@ button:focus-visible{outline:2px solid var(--red);outline-offset:1px;border-radi
 .tab[aria-selected="true"]{background:var(--bg);color:var(--ink)}
 
 /* 본문 */
-.panel{flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch}
-.pin{padding:12px 14px 18px}
+.pw{flex:1;min-height:0;position:relative;display:flex;flex-direction:column}
+.pw::after{content:"";position:absolute;left:0;right:0;bottom:0;height:56px;background:linear-gradient(rgba(245,245,247,0),var(--bg) 85%);pointer-events:none;opacity:0;transition:opacity .2s}
+.pw.has-more::after{opacity:1}
+.hint{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:6;background:#29367c;color:#fff;font-size:12.5px;font-weight:800;padding:6px 14px;border-radius:999px;box-shadow:0 2px 8px rgba(29,33,51,.25);white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+.pw.has-more .hint{opacity:1;pointer-events:auto}
+.pw.has-more.scrolled .hint{opacity:0;pointer-events:none}
+.totop{position:absolute;right:10px;bottom:10px;z-index:6;background:var(--card);color:#29367c;border:1px solid var(--line);font-size:12px;font-weight:800;padding:6px 11px;border-radius:999px;box-shadow:0 2px 8px rgba(29,33,51,.15)}
+.panel{flex:1;overflow-y:auto;overflow-x:hidden;position:relative;-webkit-overflow-scrolling:touch}
+.pin{padding:12px 14px 56px}
+.morebtn{display:block;width:100%;margin-top:10px;padding:9px;text-align:center;border:1px solid var(--line);border-radius:10px;font-size:13px;font-weight:800;color:#29367c;background:var(--card)}
 .lead{font-size:13px;color:var(--sub);margin:0 2px 10px;word-break:keep-all}
 .lead b{color:var(--ink)}
 .more{margin:16px 2px 8px;font-size:13px;font-weight:900;color:var(--ink);display:flex;align-items:center;gap:8px}
@@ -184,7 +192,7 @@ button:focus-visible{outline:2px solid var(--red);outline-offset:1px;border-radi
  .t1{flex-wrap:nowrap;gap:8px}.t1 h1{font-size:16px;white-space:nowrap;gap:6px}.t1 h1 .logo{width:28px;height:28px}.rng{font-size:11px;padding:1px 7px;white-space:nowrap}.next{font-size:12.5px;margin-top:8px}
  .stat{display:none}
  .tab{font-size:13px;padding:8px 2px 9px}.tab small{display:none}
- .pin{padding:10px 10px 16px}
+ .pin{padding:10px 10px 52px}
  .fx b{font-size:15px}
  .row{grid-template-columns:58px 1fr auto;gap:8px;padding:10px}
  .kpi b{font-size:17px}
@@ -227,7 +235,7 @@ button:focus-visible{outline:2px solid var(--red);outline-offset:1px;border-radi
    <button class="tab" role="tab" data-v="chp" type="button">챔피언<small>랭킹</small></button>
   </div>
  </div>
- <div class="panel" id="panel" role="tabpanel"></div>
+ <div class="pw" id="pw"><div class="panel" id="panel" role="tabpanel"></div><button class="hint" id="hint" type="button">아래로 더 보기 ▾</button><button class="totop" id="totop" type="button" hidden>▲ 맨 위로</button></div>
  <div class="ft"><span class="msg">새 대회·대진이 발표될 때마다 <b>이 게시물</b>에 업데이트돼요</span><span class="asof" id="asof"></span></div>
 </div>
 
@@ -353,14 +361,19 @@ function bout(f){
  c.append(el('div','how','<span class="m">'+esc(f.m)+'</span>'+(rt?'<span class="rt">'+rt+'</span>':'')));
  if(f.note)c.append(el('div','note2',esc(f.note)));
  return c}
+const MOB=window.matchMedia('(max-width:640px)').matches;
+const LIM0=MOB?8:15,LIMSTEP=MOB?10:20;
+let resLimit=LIM0;
 function viewRes(){
  const p=el('div','pin');
  p.append(el('p','lead','<b>'+esc(RES.ev)+'</b> · '+esc(RES.date)+' · '+esc(RES.venue)+'<br>국내 격투기 역사상 최다 관중 대회. 타이틀전 6경기 포함 모두 15경기예요. 이름 옆 순위는 <b>현재</b> 공식 랭킹이에요.<br><span class="src">※ '+esc(RANK_ASOF)+'</span>'));
  p.append(el('div','kpi','<div><b>21,177</b><span>입장권 매진 (55분)</span></div><div><b>6</b><span>타이틀전 · 새 챔피언 2</span></div><div><b>15</b><span>전체 경기</span></div>'));
- p.append(el('div','more','2부 · 메인카드'));
- RES.fights.filter(f=>f.part===2).forEach(f=>p.append(bout(f)));
- p.append(el('div','more','1부'));
- RES.fights.filter(f=>f.part===1).forEach(f=>p.append(bout(f)));
+ const shown=RES.fights.slice(0,resLimit);
+ [[2,'2부 · 메인카드'],[1,'1부']].forEach(([pt,lb])=>{const l=shown.filter(f=>f.part===pt);if(!l.length)return;
+  p.append(el('div','more',lb));l.forEach(f=>p.append(bout(f)))});
+ const rest=RES.fights.length-shown.length;
+ if(rest>0){const m=el('button','morebtn','나머지 경기 더 보기 ('+rest+'경기)');m.type='button';
+  m.onclick=()=>{const k=panel.scrollTop;resLimit+=LIMSTEP;show('res');panel.scrollTop=k;updScroll()};p.append(m)}
  return p}
 
 /* ---------- 탭 2: 2026 시즌 ---------- */
@@ -420,10 +433,16 @@ function viewChp(){
 /* ---------- 탭 전환 ---------- */
 let view='res';
 const VIEWS={res:viewRes,sea:viewSea,sch:viewSch,chp:viewChp};
-const panel=document.getElementById('panel');
+const panel=document.getElementById('panel'),pw=document.getElementById('pw'),hint=document.getElementById('hint'),totop=document.getElementById('totop');
+function updScroll(){const rest=panel.scrollHeight-panel.scrollTop-panel.clientHeight;
+ pw.classList.toggle('has-more',rest>24);pw.classList.toggle('scrolled',panel.scrollTop>40);
+ totop.hidden=panel.scrollTop<panel.clientHeight*.8}
+panel.addEventListener('scroll',updScroll,{passive:true});window.addEventListener('resize',updScroll);
+hint.onclick=()=>panel.scrollBy({top:panel.clientHeight*.7,behavior:'smooth'});
+totop.onclick=()=>panel.scrollTo({top:0,behavior:'smooth'});
 function show(v){const same=v===view;const keep=same?panel.scrollTop:0;view=v;
  document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===v));
- panel.innerHTML='';panel.append(VIEWS[v]());panel.scrollTop=keep}
+ panel.innerHTML='';panel.append(VIEWS[v]());panel.scrollTop=keep;requestAnimationFrame(updScroll)}
 document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.v));
 if(window.__DC_OK){renderTop();show('res');setInterval(()=>{renderTop();if(view==='sch')show('sch')},60000)}
 </script>
